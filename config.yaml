@@ -1,0 +1,12 @@
+data:
+  raw_path: "data/raw/credit_data.csv"
+  processed_path: "data/processed/credit_processed.csv"
+
+features:
+  numerical: ['income', 'age', 'loan_amount', 'credit_history_length', 'num_credit_cards']
+  categorical: ['employment_status', 'education_level', 'marital_status']
+  target: 'credit_score'
+
+model:
+  test_size: 0.2
+  random_state: 42
